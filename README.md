@@ -32,7 +32,7 @@ Right now I'm leveling up into **full-stack + AI**: building agents, automating 
 ### 🛠 Tech stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,threejs,python,cpp,figma,git,github,vscode&perline=13" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Three.js, Python, C++, Figma, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,threejs,python,cpp,figma,git,github,vscode&perline=13" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Three.js, Python, Figma, Git, GitHub, VS Code, Terminal" />
 </p>
 
 ![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=flat-square&logo=shadcnui&logoColor=white)
