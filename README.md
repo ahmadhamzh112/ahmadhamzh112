@@ -4,7 +4,8 @@ Front-end developer growing into a **Full-Stack AI Developer**.
 I build fast, animated web apps with React & Next.js, and I automate work with AI agents and n8n.
 
 ### 🔭 Currently
-- Building a **social media app** with React
+- Building a **social media app** with React.js
+- Building a **E-commerce app** with Next.js
 - Building a **personal AI assistant** that runs locally on my laptop
 - Going deeper into **Next.js** and **TypeScript**
 
