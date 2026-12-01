@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/ahmadhamzh112">
+<a href="https://github.com/ahmedhamzadev">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=520&lines=Front-End+Developer+%C2%B7+React+%26+Next.js;Growing+into+a+Full-Stack+AI+Developer;Automating+work+with+AI+agents+%26+n8n" alt="Typing animation: Front-End Developer, growing into a Full-Stack AI Developer" />
 </a>
 
