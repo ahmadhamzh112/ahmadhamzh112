@@ -29,17 +29,36 @@ Right now I'm leveling up into **full-stack + AI**: building agents, automating 
 | **E-commerce App** | Next.js | A full online store experience |
 | **Personal AI Assistant** | AI / Local | A "Jarvis"-style assistant that runs locally on my laptop |
 
-### 🛠 Tech stack
+### 🛠 Languages & Tools
+
+**Languages & Frameworks**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,threejs,python,cpp,figma,git,github,vscode&perline=13" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Three.js, Python, Figma, Git, GitHub, VS Code, Terminal" />
+  <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" title="HTML" />
+  <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" title="CSS" />
+  <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" title="React" />
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" title="Next.js" />
+  <img src="https://skillicons.dev/icons?i=threejs" width="48" height="48" alt="Three.js" title="Three.js" />
+  <img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" title="C++" />
+  <img src="./icons/shadcn.svg" width="48" height="48" alt="shadcn/ui" title="shadcn/ui" />
+  <img src="./icons/gsap.svg" width="48" height="48" alt="GSAP" title="GSAP" />
 </p>
 
-![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=flat-square&logo=shadcnui&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-412991?style=flat-square&logo=openai&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
+**AI & Tools**
+
+<p align="left">
+  <img src="./icons/n8n.svg" width="48" height="48" alt="n8n" title="n8n" />
+  <img src="./icons/claude.svg" width="48" height="48" alt="Claude" title="Claude" />
+  <img src="./icons/cursor.svg" width="48" height="48" alt="Cursor" title="Cursor" />
+  <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" title="VS Code" />
+  <img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Terminal" title="Terminal" />
+  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub" />
+  <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" title="Figma" />
+</p>
 
 ### 🤝 Let's connect
 
