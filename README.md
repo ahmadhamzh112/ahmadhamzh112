@@ -59,6 +59,12 @@ Right now I'm leveling up into **full-stack + AI**: building agents, automating 
   <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" title="Figma" />
 </p>
 
-### 🤝 Let's connect
+---
 
-I'm always happy to talk about front-end, AI automation, or new project ideas. Reach out on [LinkedIn](https://linkedin.com/in/ahmadhamzh) or email me at [ahmadfreelance112@gmail.com](mailto:ahmadfreelance112@gmail.com).
+<div align="center">
+
+**Open to front-end & full-stack roles · Freelance web projects · AI automation**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:A78BFA&height=110&section=footer" width="100%" alt="" />
+
+</div>
