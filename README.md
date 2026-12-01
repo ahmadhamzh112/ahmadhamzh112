@@ -40,7 +40,6 @@ Right now I'm leveling up into **full-stack + AI**: building agents, automating 
   <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" title="Next.js" />
   <img src="https://skillicons.dev/icons?i=threejs" width="48" height="48" alt="Three.js" title="Three.js" />
   <img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python" />
-  <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" title="C++" />
   <img src="./icons/shadcn.svg" width="48" height="48" alt="shadcn/ui" title="shadcn/ui" />
   <img src="./icons/gsap.svg" width="48" height="48" alt="GSAP" title="GSAP" />
 </p>
@@ -50,6 +49,7 @@ Right now I'm leveling up into **full-stack + AI**: building agents, automating 
 <p align="left">
   <img src="./icons/n8n.svg" width="48" height="48" alt="n8n" title="n8n" />
   <img src="./icons/claude.svg" width="48" height="48" alt="Claude" title="Claude" />
+  <img src="./icons/chatgpt.svg" width="48" height="48" alt="ChatGPT" title="ChatGPT" />
   <img src="./icons/cursor.svg" width="48" height="48" alt="Cursor" title="Cursor" />
   <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" title="VS Code" />
   <img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Terminal" title="Terminal" />
